@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.ipad-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.ipad-section h1 {
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 50px;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 220px;
+}
+
+.card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.compare {
+    margin-top: 60px;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #0071e3;
+    font-size: 16px;
+}
+
